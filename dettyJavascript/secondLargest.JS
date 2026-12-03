@@ -1,4 +1,4 @@
-function sectionLargest(numbers) {
+function secondLargest(numbers) {
     let largest = numbers[0];
     let second = numbers[0];
     for (let num = 1; num < numbers.length; num++) {
